@@ -4,6 +4,6 @@
 
 * [**Installation**](Installation)
 * [Configure](Configure)
-* [Modules](OpenDSP Modules)
-* [MIDI Map](MIDI Maps)
-* [OSC Map](OSC Map)
+* [Modules](Modules)
+* [MIDI Map](MIDIMap)
+* [OSC Map](OSCMap)
