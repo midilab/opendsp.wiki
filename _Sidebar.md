@@ -4,6 +4,14 @@
 
 * [**Installation**](Installation)
 * [Configure](Configure)
+* [Display](Display)
+* [File Share](Samba)
+* [Network Access](Network)
+
+## [How to DSP?](DSP)
+
+* [Audio](AudioDSP)
+* [Video](VideoDSP)
 * [Modules](Modules)
 * [MIDI Map](MIDIMap)
 * [OSC Map](OSCMap)
