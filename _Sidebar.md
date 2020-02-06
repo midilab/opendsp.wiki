@@ -15,3 +15,10 @@
 * [Modules](Modules)
 * [MIDI Map](MIDIMap)
 * [OSC Map](OSCMap)
+
+## [Troubleshooting](Troubleshooting)
+
+* [Audio](AudioDSPFix)
+* [Video](VideoDSPFix)
+* [MIDI](MIDIFix)
+* [OSC](OSCFix)
