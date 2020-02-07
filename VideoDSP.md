@@ -17,3 +17,6 @@ By default opendsp boots with legacy driver for more compatibility, but you are 
 **Lebiniou**: You get real smooth textures and nice FPS from it by running with OpenGL output module with Fake Kms driver. It buggys on Full Kms driver and you get no accelleration at all by using legacy driver.  
 
 **Omxplayer**: Runs perfect!(better than my laptop by the way) on Legacy and Fake Kms drivers. Gives no image on Full Kms driver  
+
+# GPU Tricks
+https://github.com/anholt/mesa/wiki/VC4-Performance-Tricks
