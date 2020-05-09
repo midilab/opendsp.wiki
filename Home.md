@@ -15,7 +15,7 @@ No need for monitor, keyboard or mouse. By making use of MIDI and OSC protocols 
   
 ## What OpenDSP is NOT?
 
-OpenDSP does not intent to be a operational system, instead, all the focus is directed to the opendspd, the daemon project that handles all the OpenDSP ecosystem.   
+OpenDSP does not intent to be a operational system or a linux sub-distro, instead, all the focus is directed to the [opendspd](https://github.com/midilab/opendspd), the daemon project that handles all the OpenDSP ecosystem.   
   
 But for now OpenDSP is distributed as a tunned archlinux distribution for realtime DSP. On the roadmap we want to port all the ecosystem to Yocto to be able to easier release more different computer architectures images as possible without invest too much time on that task.  
   
