@@ -4,7 +4,7 @@ All the user data are stored on a separate partition. This is the place where yo
 
 You can access your data when OpenDSP is up and running via network by using Samba or SFTP protocols.  
   
-If you need help to setup your OpenDSP for network access, please go to [Network](../Network) page.  
+If you need help to setup your OpenDSP for network access, please go to [Network](Network) page.  
 
 ### Samba-Shares
 
