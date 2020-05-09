@@ -1,7 +1,7 @@
 ## Installation
 
 ### Download
-There are currently avaliable only for raspberry pi2 and pi3.  
+OpenDSP are currently avaliable only for raspberry pi2 and pi3.  
   
 **[OpenDSP 0.10](https://github.com/midilab/opendsp/releases/download/v0.10.0/opendsp_0.10.0-raspberry_pi2_3.zip)**
     
