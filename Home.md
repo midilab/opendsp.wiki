@@ -34,6 +34,8 @@ djing-mixx: for professional DJ mixing
 
 MODs are modules with one or more apps and connections/states tied togheter to obtain a common DSP task.  
   
+A MOD is organized and contained within a directory on /data/mods/, all the meta programming for the MOD and projects used by the user are keep together for the easy share of it across the web and to make it easier for MOD creators and contributors on the community to spread their work.    
+  
 ## Getting Started
   
 * Download and install  
