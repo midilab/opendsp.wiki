@@ -11,9 +11,11 @@ OpenDSP enables you to emulate many old classic music machines like Yamaha DX7, 
   
 Programming realtime interactive images, video and audio by using Processing and Puredata in a fully constomizable and automated environment aims for live artists.   
   
-No need for monitors, keyboards or mouse. By making use of MIDI and OSC protocols you can use a lot of different products on the market to control your OpenDSP, from MIDI controllers to OSC programs running on a tablet or celphone.    
+No need for monitor, keyboard or mouse. By making use of MIDI and OSC protocols you can use a lot of different products on the market to control your OpenDSP, from MIDI controllers to OSC programs running on a tablet or celphone.    
   
-OpenDSP does not intent to be a operational system, instead all the focus is directed to the opendspd, the daemon project that handles all the opendsp ecosystem.   
+## What is NOT OpenDSP?
+
+OpenDSP does not intent to be a operational system, instead, all the focus is directed to the opendspd, the daemon project that handles all the OpenDSP ecosystem.   
   
 But for now OpenDSP is distributed as a tunned archlinux distribution for realtime DSP. On the roadmap we want to port all the ecosystem to Yocto to be able to easier release more different computer architectures images as possible without invest too much time on that task.  
 
