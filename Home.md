@@ -9,7 +9,7 @@ OpenDSP allows you to turn your Raspberry Pi or PC into a standalone machine for
   
 OpenDSP enables you to emulate many old classic music machines like Yamaha DX7, Moog, Fender Cabinets, Roland Space Echo 201, Spring Reverbs and others.  
   
-Programming realtime interactive images, video and audio by using Processing and Puredata in a fully constomizable and automated environment aims for live artists.   
+Programming realtime interactive images, video and audio by using Processing and Puredata in a fully constomizable and automated environment aimed for live artists.   
   
 No need for monitor, keyboard or mouse. By making use of MIDI and OSC protocols you can use a lot of different products on the market to control your OpenDSP, from MIDI controllers to OSC programs running on a tablet or celphone.    
   
@@ -41,7 +41,7 @@ audio-vlc: MIDI/OSC automated generic audio player.
   
 OpenDSP will automatically load on boot your last used MOD. Just turn it on and use it!  
   
-To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI, get more info on [Display](Display) page.  
+To create and manage specific projects for a MOD you can make use of Virtual Display accessible via *HTTP* or *VNC* protocols or make use of Native Display via HDMI, keyboard and mouse. Get more info on [Display](Display) page.  
   
 To use a downloaded MOD just copy the MOD directory into your user data directory /mods/ and load it! Get more info about user data directory on [User Data](User-Data) page.  
   
@@ -49,11 +49,11 @@ To use a downloaded MOD just copy the MOD directory into your user data director
   
 MODs are modules with one or more apps and connections/states tied together to obtain a common DSP task.  
   
-A MOD is organized and contained within a directory on /data/mods/, all the meta programming for the MOD and projects used by the user are keep together for the easy share of it across the web and to make it easier for MOD creators and contributors on the community to spread their work.  
+A MOD is organized and contained within the user directory on /mods/, all the meta programming for the MOD and projects used by the user are keep together for the easy share of it across the web and to make it easier for MOD creators and contributors on the community to spread their work.  
     
 ## Getting Started
   
 * [Download and install](Installation)  
-* Boot and make first configuration setup  
+* [Boot and make first configuration setup](Config)  
 * [Accessing your User Data](User-Data)
-* Load your first MOD
+* [Load your first MOD](Modules)
