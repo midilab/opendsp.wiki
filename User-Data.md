@@ -17,7 +17,7 @@ If you need help to setup your OpenDSP for network access, please go to [Network
 
 ### SFTP
 
-[SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) or SSH File Transfer Protocol also called Secure File Transfer Protocol is a network protocol that allows you to securely transfer files over a network. Naturally both your PC and RetroPie system will need to be connected to the same network via Ethernet or Wifi in order to successfully transfer your files. 
+[SFTP](https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol) or SSH File Transfer Protocol also called Secure File Transfer Protocol is a network protocol that allows you to securely transfer files over a network. Naturally both your PC and OpenDSP system will need to be connected to the same network via Ethernet or Wifi in order to successfully transfer your files. 
 
 There are many SFTP programs out there:
 
@@ -27,7 +27,7 @@ There are many SFTP programs out there:
 **Connection settings:** 
 
 - Protocol: `SFTP`
-- IP address: To find the IP address of your OpenDSP...
+- IP address: `OpenDSP IP Address` if you dont know it, please check [Network](Network) page
 - Username: `opendsp` (default)
 - Password: `opendspd` (default)
 
