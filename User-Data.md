@@ -1,3 +1,11 @@
+# User Data
+
+All the user data are stored on a separate partition. This is the place where you store all your projects saved, samples, synthesizer configs, video and audio files and any media to be used on yout OpenDSP.
+
+You can access your data when OpenDSP is up and running via network by using Samba or SFTP protocol.  
+  
+If you need help to setup your OpenDSP for network access, please go to [Network](../Network) page.  
+
 ### Samba-Shares
 
 [Samba](https://www.samba.org/samba/what_is_samba.html) is a software suite that allows you to access file systems over the network. Naturally both your PC and Pi will need to be connected to the same network via Ethernet or Wifi in order to successfully transfer your files. 
