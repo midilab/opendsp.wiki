@@ -4,6 +4,7 @@
 
 * [**Installation**](Installation)
 * [Configure](Configure)
+* [Audio](Audio)
 * [Display](Display)
 * [User Data](User-Data)
 
