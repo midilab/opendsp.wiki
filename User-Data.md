@@ -2,7 +2,7 @@
 
 All the user data are stored on a separate partition. This is the place where you store all your projects saved, samples, synthesizer configs, video and audio files and any media to be used on yout OpenDSP.
 
-You can access your data when OpenDSP is up and running via network by using Samba or SFTP protocol.  
+You can access your data when OpenDSP is up and running via network by using Samba or SFTP protocols.  
   
 If you need help to setup your OpenDSP for network access, please go to [Network](../Network) page.  
 
