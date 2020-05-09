@@ -5,7 +5,7 @@
 * [**Installation**](Installation)
 * [Configure](Configure)
 * [Display](Display)
-* [File Share](Samba)
+* [File Share](File-Share)
 * [Network Access](Network)
 
 ## [How to DSP?](DSP)
