@@ -1,11 +1,11 @@
-# OpenDSP
+# OpenDSP Wiki
 
 | Latest Version  | [**0.10**](https://github.com/midilab/opendsp/releases/download/v0.10.0/opendsp_0.10.0-raspberry_pi2_3.zip)  | [Changelog](https://github.com/midilab/opendsp/releases)  |
 |:---:|:---:|:---:|
 
 ## What is OpenDSP?
 
-OpenDSP allows you to turn your Raspberry Pi or PC into a standalone machine for audio, video and general digital signal processing with realtime capabilities.  
+OpenDSP allows you to turn your Raspberry Pi or PC into a standalone machine for audio, video and general digital signal processing with realtime capabilities for lower latencies.  
   
 OpenDSP enables you to emulate many old classic music machines like Yamaha DX7, Moog, Fender Cabinets, Roland Space Echo 201, Spring Reverbs and others.  
   
@@ -41,9 +41,9 @@ audio-vlc: MIDI/OSC automated generic audio player.
   
 OpenDSP will automatically load on boot your last used MOD. Just turn it on and use it!  
   
-To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI.  
+To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI, get more info on [Display](../Display) page.  
   
-To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it!  
+To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it! Get more info on [File Share](../File-Share) page.  
   
 ## What are MODs?
   
