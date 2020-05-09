@@ -1,5 +1,3 @@
-just random notes for now...
-
 # Video Drivers
 3 video drivers to pickup for your raspberry GPU:
 - Legacy
