@@ -41,9 +41,9 @@ audio-vlc: MIDI/OSC automated generic audio player.
   
 OpenDSP will automatically load on boot your last used MOD. Just turn it on and use it!  
   
-To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI, get more info on [Display](../Display) page.  
+To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI, get more info on [Display](Display) page.  
   
-To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it! Get more info on [File Share](../File-Share) page.  
+To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it! Get more info on [File Share](File-Share) page.  
   
 ## What are MODs?
   
@@ -53,7 +53,7 @@ A MOD is organized and contained within a directory on /data/mods/, all the meta
     
 ## Getting Started
   
-* [Download and install](../Installation)  
+* [Download and install](Installation)  
 * Boot and make first configuration setup  
-* [Learn how to access OpenDSP filesystem](../File-Share)
+* [Learn how to access OpenDSP filesystem](File-Share)
 * Load your first MOD
