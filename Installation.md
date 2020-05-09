@@ -9,11 +9,11 @@ If you get the error `Illegal Instruction` when it boots or if it just boots int
 
 ### Extract
 
-Once you have downloaded your SD card image you need to extract it using a program such as [7-Zip](http://www.7-zip.org/). You will extract the downloaded **.zip** file and the extracted file will be a **.img** file.
+Once you have downloaded your SD card image you need to extract it. You will extract the downloaded **.zip** file and the extracted file will be a **.img** file.
 
-To extract from the command line, you can type the following into a Terminal window, placing X with version you downloaded:
+To extract from the command line, you can type the following into a Terminal window:
 
-`gunzip opendsp_0.10.0-raspberry_pi2_3.zip`
+`unzip opendsp_0.10.0-raspberry_pi2_3.zip`
 
 ### Install
 
@@ -22,6 +22,8 @@ To install the OpenDSP SD image on your MicroSD card. (You may need a MicroSD ca
 1. For Windows you can use a [Etcher](https://etcher.io/) or [Win32DiskImager](http://sourceforge.net/projects/win32diskimager/) 
 2. For macOS you can use [Etcher](https://etcher.io/) or [Apple Pi Baker](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/) 
 3. For Linux you can use `dd` command or [Etcher](https://etcher.io/)
+
+`sudo dd bs=1M if=opendsp_0.10.0-raspberry_pi2_3.img of=/dev/sdcard status=progress`
 
 See [the official Raspberry Pi "WRITING AN IMAGE TO THE SD CARD" instructions](https://www.raspberrypi.org/documentation/installation/installing-images/).
 
