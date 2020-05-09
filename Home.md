@@ -13,25 +13,38 @@ Programming realtime interactive images, video and audio by using Processing and
   
 No need for monitor, keyboard or mouse. By making use of MIDI and OSC protocols you can use a lot of different products on the market to control your OpenDSP, from MIDI controllers to OSC programs running on a tablet or celphone.    
   
-## What is NOT OpenDSP?
+## What OpenDSP is NOT?
 
 OpenDSP does not intent to be a operational system, instead, all the focus is directed to the opendspd, the daemon project that handles all the OpenDSP ecosystem.   
   
 But for now OpenDSP is distributed as a tunned archlinux distribution for realtime DSP. On the roadmap we want to port all the ecosystem to Yocto to be able to easier release more different computer architectures images as possible without invest too much time on that task.  
-
+  
 PS: only raspberry pi2/pi3 images avaliable for now... keep in touch for more architectures releases.  
   
 ## How dos it works?
 
 The OpenDSP orchestrates all the apps and realtime tunnings needed to gives you a simple and clean way to use you computer for audio and video as a embedded system with MIDI and OSC support.  
   
-Each OpenDSP MOD transforms you machine into a DSP unit to handle a specific task.  
+OpenDSP loads on user request a specific MOD - module. Each MOD contains user projects that can be loaded on demand too.  
+  
+Each OpenDSP MOD transforms you machine into a DSP unit to handle a specific task. All MODs interfaces via MIDI and OSC.    
   
 Examples of MODS:  
   
-djing-mixx: for professional DJ mixing
-...  
-
+modular-ingen: generic modular environemnt for audio - like a virtual eurorack.   
+dsp-processing: programming interactive visual using java environment of processing!  
+daw-qtracktor: professional mixing and mastering environment for record studios.  
+tracker-sunvox: powerfull tracker for live and compose electronic music.   
+djing-mixx: for professional DJ mixing - like traktor.  
+looper-luppp: realtime performance 8 tracks audio looper.  
+audio-vlc: MIDI/OSC automated generic audio player.  
+  
+OpenDSP will automatically load on boot your last used MOD. Just turn it on and use it!  
+  
+To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI.  
+  
+To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it!  
+  
 ## What are MODs?
 
 MODs are modules with one or more apps and connections/states tied togheter to obtain a common DSP task.  
