@@ -5,19 +5,17 @@
 * [**Installation**](Installation)
 * [Configure](Configure)
 * [Display](Display)
-* [File Share](File-Share)
-* [Network Access](Network)
+* [User Data](File-Share)
 
 ## [How to DSP?](DSP)
 
-* [Audio](AudioDSP)
-* [Video](VideoDSP)
 * [Modules](Modules)
 * [MIDI Map](MIDIMap)
 * [OSC Map](OSCMap)
 
 ## [Troubleshooting](Troubleshooting)
 
+* [Network Access](Network)
 * [Audio](AudioDSPFix)
 * [Video](VideoDSPFix)
 * [MIDI](MIDIFix)
