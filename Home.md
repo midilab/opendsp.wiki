@@ -54,6 +54,6 @@ A MOD is organized and contained within the user directory on /mods/, all the me
 ## Getting Started
   
 * [Download and install](Installation)  
-* [Boot and make first configuration setup](Config)  
+* [Boot and make first configuration setup](Configure)  
 * [Accessing your User Data](User-Data)
 * [Load your first MOD](Modules)
