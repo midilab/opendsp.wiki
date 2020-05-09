@@ -1,4 +1,4 @@
-# [Manual](https://github.com/midilab/opendsp/wiki)
+# [Wiki](https://github.com/midilab/opendsp/wiki)
 
 ## [Getting Started](Installation)
 
