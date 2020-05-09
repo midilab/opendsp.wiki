@@ -34,9 +34,9 @@ Examples of MODS:
 modular-ingen: generic modular environemnt for audio - like a virtual eurorack.   
 dsp-processing: programming interactive visual using java environment of processing!  
 daw-qtracktor: professional mixing and mastering environment for record studios.  
-tracker-sunvox: powerfull tracker for live and compose electronic music.   
+tracker-sunvox: powerfull tracker for composing and live electronic music.   
 djing-mixx: for professional DJ mixing - like traktor.  
-looper-luppp: realtime performance 8 tracks audio looper.  
+looper-luppp: realtime 8 tracks performance audio looper.  
 audio-vlc: MIDI/OSC automated generic audio player.  
   
 OpenDSP will automatically load on boot your last used MOD. Just turn it on and use it!  
@@ -46,11 +46,11 @@ To create and manage specific projects for a MOD you can make use of Virtual Dis
 To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it!  
   
 ## What are MODs?
-
-MODs are modules with one or more apps and connections/states tied togheter to obtain a common DSP task.  
   
-A MOD is organized and contained within a directory on /data/mods/, all the meta programming for the MOD and projects used by the user are keep together for the easy share of it across the web and to make it easier for MOD creators and contributors on the community to spread their work.    
+MODs are modules with one or more apps and connections/states tied together to obtain a common DSP task.  
   
+A MOD is organized and contained within a directory on /data/mods/, all the meta programming for the MOD and projects used by the user are keep together for the easy share of it across the web and to make it easier for MOD creators and contributors on the community to spread their work.  
+    
 ## Getting Started
   
 * Download and install  
