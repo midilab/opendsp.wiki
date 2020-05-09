@@ -43,7 +43,7 @@ OpenDSP will automatically load on boot your last used MOD. Just turn it on and 
   
 To create and manage specific projects for a MOD you can make use of Virtual Display accesible vir http or vnc protocols or make use of Native Display via HDMI, get more info on [Display](Display) page.  
   
-To use a downloaded MOD just copy the MOD directory into your /data/mods/ and load it! Get more info on [File Share](File-Share) page.  
+To use a downloaded MOD just copy the MOD directory into your user data directory /mods/ and load it! Get more info about user data directory on [User Data](User-Data) page.  
   
 ## What are MODs?
   
