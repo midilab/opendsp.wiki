@@ -53,7 +53,7 @@ A MOD is organized and contained within a directory on /data/mods/, all the meta
     
 ## Getting Started
   
-* Download and install  
+* [Download and install](../Installation)  
 * Boot and make first configuration setup  
 * Learn how to access OpenDSP filesystem
 * Load your first MOD
