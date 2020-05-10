@@ -27,10 +27,8 @@ You have a tool to change all the OpenDSP services passwords at once for Virtual
   
 # Audio
 
-The newer onboard soundcard of raspberry can deals with low latency nicely if you follow some steps.
-
-We do encourage you to invest on a external soundcard for better and professional results, from Hifiberrys to Behringer UCA202 you got a plenty of cheap but good soundcards to use avaliable on the market.  
+- [Raspberry PI2/PI3](RaspberryAudio)
 
 # Video
 
-Video config section  
+- [Raspberry PI2/PI3](RaspberryVideo)
