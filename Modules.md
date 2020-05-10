@@ -43,7 +43,6 @@ audio_output: "opendsp:1, opendsp:2"
 name: lebiniou
 path: /projects/lebiniou/
 args: -x 640 -y 480
-project: "opendsp,opendsp2"
 display: native
 audio_input: "sunvox:1, sunvox:2"
 
