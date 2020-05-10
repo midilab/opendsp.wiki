@@ -8,9 +8,9 @@ Get access to a virtual or native display to make basic initial configurations.
 
 The user data partition is separated from the rest of the system and it is setup as 256mb when you install the image of OpenDSP into your sdcard.  
   
-To make use of you large sampler library, dj set music files and GBs of videos, you may want to extend the size of your user data partition to take the rest of sdcard empty space.  
+To make use of your large sampler library, dj set music files and GBs of videos, you may want to extend the size of your user data partition to take the rest of sdcard empty space.  
   
-If you have a 32gb sdcard, the user data partition will be resized near to 32gb in size(3GB are for OpenDSP operational system).  
+If you have a 32gb sdcard, for example, the user data partition will be resized near to 29gb in size(3GB are for OpenDSP operational system).  
   
 - Click on OpenDSP Menu > Manage > Tools > Resize Sdcard
 - Follow the instructions that will appear on a terminal window
@@ -27,8 +27,10 @@ You have a tool to change all the OpenDSP services passwords at once for Virtual
   
 # Audio
 
-Audio config section...
+The newer onboard soundcard of raspberry can deals with low latency nicely if you follow some steps.
+
+We do encourage you to invest on a external soundcard for better and professional results, from Hifiberrys to Behringer UCA202 you got a plenty of cheap but good soundcards to use avaliable on the market.  
 
 # Video
 
-Video config section
+Video config section  
