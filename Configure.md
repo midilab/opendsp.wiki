@@ -11,15 +11,19 @@ To make use of your large sampler library, dj set music files and GBs of videos,
 If you have a 32gb sdcard, for example, the user data partition will be resized near to 29gb in size(3GB are for OpenDSP operational system).  
   
 - Click on OpenDSP Menu > Manage > Tools > Resize Sdcard
+- Or, via SSH: 
+`sudo resizesd`
 - Follow the instructions that will appear on a terminal window
 - When finished it will asks you for system restart
 - Next boot you are ready to use your resized user data partition 
-
+  
 ### Change default password
 
 You have a tool to change all the OpenDSP services passwords at once for Virtual Display VNC, SSH/SFTP Access, Samba File Share
-  
+ 
 - Click on OpenDSP Menu > Manage > Tools > Change Password
+- Or, via SSH: 
+`sudo changepassword`
 - Follow the instructions that will appear on a terminal window
 - You are done!
   
