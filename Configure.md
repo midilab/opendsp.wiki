@@ -1,8 +1,6 @@
 # First boot?
 
-Get access to a virtual or native display to make basic initial configurations. 
-- [Display](Display)
-- [Network](Network)
+Get access to a [virtual/native display](Display) or [ssh session](Network) to make basic initial configurations. 
 
 ### Resize SD user data partition
 
