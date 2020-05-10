@@ -29,8 +29,8 @@ You have a tool to change all the OpenDSP services passwords at once for Virtual
   
 # Audio
 
-- [Raspberry PI2/PI3](RaspberryAudio)
+- [Raspberry PI2/PI3](Raspberry-Audio)
 
 # Video
 
-- [Raspberry PI2/PI3](RaspberryVideo)
+- [Raspberry PI2/PI3](Raspberry-Video)
