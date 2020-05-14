@@ -11,8 +11,8 @@
 ## [How to DSP?](DSP)
 
 * [Modules](Modules)
-* [MIDI Map](MIDIMap)
-* [OSC Map](OSCMap)
+* [MIDI Map](MIDI-Mapping)
+* [OSC Map](OSC-Mapping)
 
 ## [Troubleshooting](Troubleshooting)
 
