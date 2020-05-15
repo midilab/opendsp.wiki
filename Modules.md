@@ -73,16 +73,17 @@ You can create Mods using the following opensource applications ecosystem:
 + trackers  
 – sunvox  
 – milkytrack  
+- klystrack  
 + modular synthesis  
 – carla  
 – carla-rack  
 – ingen  
 + video  
 – lebiniou  
-– xjadeo  
+– omxplayer  
 – vlc  
 + modular programming  
 – puredata  
-– non-session-manager  
+– processing  
 + audio plugins  
 410 audio plugins, from effects to classic synthesizer emulations  
