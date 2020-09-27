@@ -1,6 +1,6 @@
 # OpenDSP Wiki
 
-| Latest Version  | [**0.10**](https://github.com/midilab/opendsp/releases/download/v0.10.0/opendsp_0.10.0-raspberry_pi2_3.zip)  | [Changelog](https://github.com/midilab/opendsp/releases)  |
+| Latest Version  | [**0.11**](https://github.com/midilab/opendsp/releases/download/v0.11.0/opendsp_0.11.0-raspberry_pi2_3.zip)  | [Changelog](https://github.com/midilab/opendsp/releases)  |
 |:---:|:---:|:---:|
 
 ## What is OpenDSP?
