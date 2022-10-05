@@ -21,7 +21,7 @@ To install the OpenDSP SD image on your MicroSD card. (You may need a MicroSD ca
 2. For macOS you can use [Etcher](https://etcher.io/) or [Apple Pi Baker](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/) 
 3. For Linux you can use `dd` command or [Etcher](https://etcher.io/)
 
-`sudo dd bs=1M if=opendsp_0.10.0-raspberry_pi2_3.img of=/dev/sdcard status=progress`  
+`sudo dd bs=1M if=opendsp_0.11.0-raspberry_pi2_3.img of=/dev/sdcard status=progress`  
 where /dev/sdcard should be replaced by your sdcard device  
 
 See [the official Raspberry Pi "WRITING AN IMAGE TO THE SD CARD" instructions](https://www.raspberrypi.org/documentation/installation/installing-images/).
