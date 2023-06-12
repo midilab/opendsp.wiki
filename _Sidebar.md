@@ -17,7 +17,3 @@
 ## [Troubleshooting](Troubleshooting)
 
 * [Network Access](Network)
-* [Audio](AudioDSPFix)
-* [Video](VideoDSPFix)
-* [MIDI](MIDIFix)
-* [OSC](OSCFix)
