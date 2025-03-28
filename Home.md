@@ -5,13 +5,13 @@
 
 ## What is OpenDSP?
 
-OpenDSP allows you to turn your Raspberry Pi or PC into a standalone machine for audio, video and general digital signal processing with realtime capabilities for lower latencies.  
-  
-OpenDSP enables you to emulate many old classic music machines like Yamaha DX7, Moog, Fender Cabinets, Roland Space Echo 201, Spring Reverbs and others.  
-  
-Programming realtime interactive images, video and audio by using Processing and Puredata in a fully constomizable and automated environment aimed for live artists.   
-  
-No need for monitor, keyboard or mouse. By making use of MIDI and OSC protocols you can use a lot of different products on the market to control your OpenDSP, from MIDI controllers to OSC programs running on a tablet or celphone.    
+OpenDSP allows you to turn your Raspberry Pi or PC into a standalone machine for audio, video, and general digital signal processing with real-time capabilities, offering lower latencies.
+
+OpenDSP enables you to emulate classic music machines such as the Yamaha DX7, Moog, Fender Cabinets, Roland Space Echo 201, Spring Reverbs, and more.
+
+Program real-time interactive images, video, and audio using Processing and Puredata in a fully customizable and automated environment, designed for performers, art installations, or studio sessions.
+
+No need for a monitor, keyboard, or mouse. By utilizing MIDI and OSC protocols, you can control your OpenDSP with a variety of products on the market, from MIDI controllers to OSC programs running on a tablet or smartphone.
   
 ## What OpenDSP is NOT?
 
